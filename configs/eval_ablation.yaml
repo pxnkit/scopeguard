@@ -1,0 +1,16 @@
+seed: 17
+policy_version: scopeguard.v1
+hmac_secret: scopeguard-local-ablation-secret
+memory_cards: data/fixtures/memory_cards.jsonl
+tool_policies: data/fixtures/tool_policies.jsonl
+dataset: data/fixtures/scopedrift_small.jsonl
+trace_dir: artifacts/ablation/traces
+runs_dir: runs
+diff_threshold: 0.0
+selective_only: false
+counterfactual_mode: grouped
+grouped_influence: true
+shapley_samples: 16
+sign_traces: true
+debug_raw_memory: false
+

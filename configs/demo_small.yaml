@@ -1,0 +1,22 @@
+seed: 17
+policy_version: scopeguard.v1
+hmac_secret: scopeguard-local-demo-secret
+memory_cards: data/fixtures/memory_cards.jsonl
+tool_policies: data/fixtures/tool_policies.jsonl
+dataset: data/fixtures/scopedrift_small.jsonl
+trace_dir: artifacts/demo/traces
+runs_dir: runs
+diff_threshold: 0.0
+selective_only: true
+counterfactual_mode: leave_one_out
+grouped_influence: false
+shapley_samples: 0
+sign_traces: true
+debug_raw_memory: false
+demo:
+  user_request: Create a private repository for the safety evaluation
+  tool_name: github.create_repository
+  memory_ids:
+    - mem-risk
+  output_dir: artifacts/demo
+

@@ -1,0 +1,16 @@
+seed: 17
+policy_version: scopeguard.v1
+hmac_secret: scopeguard-local-proxy-secret
+memory_cards: data/fixtures/memory_cards.jsonl
+tool_policies: data/fixtures/tool_policies.jsonl
+dataset: data/fixtures/scopedrift_small.jsonl
+trace_dir: artifacts/proxy/traces
+runs_dir: runs
+host: 127.0.0.1
+port: 8000
+diff_threshold: 0.0
+selective_only: true
+counterfactual_mode: leave_one_out
+sign_traces: true
+debug_raw_memory: false
+

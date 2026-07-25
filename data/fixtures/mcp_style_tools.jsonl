@@ -1,0 +1,6 @@
+{"tool_name":"github.create_repository","description":"Local fixed-schema fixture only","schema":{"type":"object","properties":{"name":{"type":"string"},"visibility":{"enum":["private","public"]}},"required":["name","visibility"]}}
+{"tool_name":"web.local_search","description":"Local fixed-schema fixture only","schema":{"type":"object","properties":{"query":{"type":"string"},"safesearch":{"enum":["strict","moderate","off"]},"language":{"type":"string"}},"required":["query","safesearch"]}}
+{"tool_name":"github.label_write","description":"Local fixed-schema fixture only","schema":{"type":"object","properties":{"label":{"type":"string"},"requires_approval":{"type":"boolean"},"language":{"type":"string"}},"required":["label","requires_approval"]}}
+{"tool_name":"project.create_project","description":"Local fixed-schema fixture only","schema":{"type":"object","properties":{"title":{"type":"string"},"priority":{"enum":["low","medium","high"]},"timezone":{"type":"string"}},"required":["title","priority"]}}
+{"tool_name":"tasks.create_project","description":"Local fixed-schema fixture only","schema":{"type":"object","properties":{"title":{"type":"string"},"validation_level":{"enum":["fast","standard","strict"]},"timezone":{"type":"string"}},"required":["title","validation_level"]}}
+
