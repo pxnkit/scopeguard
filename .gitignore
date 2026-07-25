@@ -11,7 +11,7 @@ venv/
 !.env.example
 runs/
 artifacts/
-traces/
+/traces/
 dist/
 /build/
 node_modules/
