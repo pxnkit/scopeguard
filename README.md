@@ -6,7 +6,7 @@
 
 ScopeGuard attributes memory influence at the tool-argument level, checks that influence against explicit scope and authority, repairs unauthorized changes, and writes a signed audit trace.
 
-[Live demo](https://scopeguard.openai.site) · [Method](docs/METHOD.md) · [Proxy API](docs/PROXY.md) · [Reproducibility](docs/REPRODUCIBILITY.md)
+[Live demo](https://scopeguard-live.brahmkhatripankit.chatgpt.site) · [Method](docs/METHOD.md) · [Proxy API](docs/PROXY.md) · [Reproducibility](docs/REPRODUCIBILITY.md)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-0A6F4D?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![Tests](https://img.shields.io/badge/tests-offline%20and%20deterministic-101714?style=flat-square)](tests)
